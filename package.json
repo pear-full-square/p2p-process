@@ -14,5 +14,7 @@
   "devDependencies": {
     "brittle": "4.5.0",
     "hypercore-crypto": "3.7.0"
-  }
+  },
+  "status": "unknown",
+  "pending": []
 }
